@@ -1,1 +1,1 @@
-Welcome to the co110a wiki!
+[Week1](https://github.com/yumao57/co110a/wiki/Week1)
