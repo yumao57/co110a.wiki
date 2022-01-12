@@ -8,7 +8,7 @@
 * [Week7](https://github.com/yumao57/co110a/wiki/Week7)  
 * [Week8](https://github.com/yumao57/co110a/wiki/Week8)  
 * [Week9](https://github.com/yumao57/co110a/wiki/Week9)  
-作業並非原創,有參考及複製自同學及老師
+作業並非原創,有參考及複製自老師及同學
 ## 補充教材學習報告
 * [Final Report](https://github.com/yumao57/co110a/wiki/Final-Report)
 
