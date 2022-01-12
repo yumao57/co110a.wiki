@@ -2,12 +2,12 @@
 * [Week1](https://github.com/yumao57/co110a/wiki/Week1)  
 * [Week2](https://github.com/yumao57/co110a/wiki/Week2)  
 * [Week3](https://github.com/yumao57/co110a/wiki/Week3)  
-* [Week4]()  
-* [Week5]()  
-* [Week6]()  
-* [Week7]()  
-* [Week8]()  
-* [Week9]()  
+* [Week4](https://github.com/yumao57/co110a/wiki/Week4)  
+* [Week5](https://github.com/yumao57/co110a/wiki/Week5)  
+* [Week6](https://github.com/yumao57/co110a/wiki/Week6)  
+* [Week7](https://github.com/yumao57/co110a/wiki/Week7)  
+* [Week8](https://github.com/yumao57/co110a/wiki/Week8)  
+* [Week9](https://github.com/yumao57/co110a/wiki/Week9)  
 ## 補充教材學習報告
 
 
