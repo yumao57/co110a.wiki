@@ -1,3 +1,14 @@
+# 常用指令
+```
+@ : memory位置
+A : A暫存器
+D : D暫存器
+M : 當前memory之值
+NULL: NO JUMP
+JGT: IF OUT>0 ,JUMP
+JNE: IF OUT!=0 ,JUMP
+JMP: JUMP 9 .JEQ: IF OUT=0 ,JUMP
+```
 # Mult
 ```
 M[2] = 0;
