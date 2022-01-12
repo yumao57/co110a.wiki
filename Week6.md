@@ -22,6 +22,7 @@ CHIP RAM64 {
 }
 ```
 # RAM512
+```
 CHIP RAM512 {
     IN in[16], load, address[9];
     OUT out[16];
@@ -41,8 +42,8 @@ CHIP RAM512 {
 
     Mux8Way16(a=r64a, b=r64b, c=r64c, d=r64d, e=r64e, f=r64f, g=r64g, h=r64h, sel=address[6..8], out=out);
 }
-```
-# RAM4K
+```  
+# RAM4K 
 ```
 CHIP RAM4K {
     IN in[16], load, address[12];
