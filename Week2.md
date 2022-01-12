@@ -182,3 +182,5 @@ CHIP DMux8Way {
     DMux(in=D3, sel=sel[0], a=e, b=f);
     DMux(in=D4, sel=sel[0], a=g, b=h);
 ```
+# 七段顯示器
+![](https://cdn.discordapp.com/attachments/929086423397707846/930891362704965632/f47947e92b104d0d.png)
